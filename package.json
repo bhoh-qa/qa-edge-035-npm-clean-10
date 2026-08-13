@@ -1,0 +1,12 @@
+{
+  "name": "npm-clean-10",
+  "version": "1.0.0",
+  "description": "npm project (current dependencies)",
+  "main": "src/index.js",
+  "dependencies": {
+    "express": "4.21.1",
+    "lodash": "4.17.21",
+    "axios": "1.7.7",
+    "zod": "3.23.8"
+  }
+}
